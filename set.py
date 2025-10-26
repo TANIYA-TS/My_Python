@@ -55,6 +55,6 @@ q={6,7}
 r={3,4}
 s={2,9}
 k=q.isdisjoint(r)
-z=s.isdisjoint(r)
+w=s.isdisjoint(r)
 print(k)
-print(z)
+print(w)
