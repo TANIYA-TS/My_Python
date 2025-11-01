@@ -141,4 +141,4 @@
 # print("Total=",tot)
 
 #JUMP STATEMENT
-#BREAK
+#BREAK statement
