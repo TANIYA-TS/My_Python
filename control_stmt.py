@@ -117,25 +117,28 @@
 # print("Total=",total)
 
 #RANGE
-a=range(5)
-print(a)
-for i in a:
-    print(i)
+# a=range(5)
+# print(a)
+# for i in a:
+#     print(i)
+#
+# r=range(0,8,2)
+# for i in r:
+#     print(i)
+#
+# #even sum-for
+# total=0
+# for i in range(0,11,2):
+#     print(i)
+#     total+=i
+# print("Total=",total)
+#
+# #odd sum-for
+# tot=0
+# for i in range(1,11,2):
+#     print(i)
+#     tot+=i
+# print("Total=",tot)
 
-r=range(0,8,2)
-for i in r:
-    print(i)
-
-#even sum-for
-total=0
-for i in range(0,11,2):
-    print(i)
-    total+=i
-print("Total=",total)
-
-#odd sum-for
-tot=0
-for i in range(1,11,2):
-    print(i)
-    tot+=i
-print("Total=",tot)
+#JUMP STATEMENT
+#BREAK
